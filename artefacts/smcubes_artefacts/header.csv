@@ -1,0 +1,48 @@
+MAINTENANCE_AGENCY_ID,HEADER_ID,TABLE_ID,DIRECTION,CODE,LABEL,VALID_FROM,VALID_TO
+FREEBIRD,F_15.00.b_X0008,F_15.00.b,X,0008,Transferred financial assets entirely recognized,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_X0039,F_15.00.b,X,0039,Associated liabilities,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_X0040,F_15.00.b,X,0040,Carrying amount,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_X0050,F_15.00.b,X,0050,Of which securitizations,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_X0060,F_15.00.b,X,0060,Of which repurchase agreements,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_X0069,F_15.00.b,X,0069,Transferred financial assets recognized to the extent of the institutions continuing involvement,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_X0090,F_15.00.b,X,0090,Carrying amount of associated liabilities,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0010,F_15.00.b,Y,0010,Financial assets held for trading,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0020,F_15.00.b,Y,0020,Equity instruments,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0030,F_15.00.b,Y,0030,Debt securities,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0040,F_15.00.b,Y,0040,Loans and advances,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0041,F_15.00.b,Y,0041,Trading financial assets,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0042,F_15.00.b,Y,0042,Equity instruments,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0043,F_15.00.b,Y,0043,Debt securities,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0044,F_15.00.b,Y,0044,Loans and advances,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0045,F_15.00.b,Y,0045,Non-trading financial assets mandatorily at fair value through profit or loss,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0046,F_15.00.b,Y,0046,Equity instruments,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0047,F_15.00.b,Y,0047,Debt securities,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0048,F_15.00.b,Y,0048,Loans and advances,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0050,F_15.00.b,Y,0050,Financial assets designated at fair value through profit or loss,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0060,F_15.00.b,Y,0060,Equity instruments,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0070,F_15.00.b,Y,0070,Debt securities,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0080,F_15.00.b,Y,0080,Loans and advances,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0091,F_15.00.b,Y,0091,Financial assets at fair value through other comprehensive income,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0092,F_15.00.b,Y,0092,Equity instruments,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0093,F_15.00.b,Y,0093,Debt securities,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0094,F_15.00.b,Y,0094,Loans and advances,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0121,F_15.00.b,Y,0121,Non-trading non-derivative financial assets measured at fair value through profit or loss,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0122,F_15.00.b,Y,0122,Equity instruments,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0123,F_15.00.b,Y,0123,Debt securities,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0124,F_15.00.b,Y,0124,Loans and advances,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0125,F_15.00.b,Y,0125,Non-trading non-derivative financial assets measured at fair value to equity,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0126,F_15.00.b,Y,0126,Equity instruments,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0127,F_15.00.b,Y,0127,Debt securities,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0128,F_15.00.b,Y,0128,Loans and advances,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0131,F_15.00.b,Y,0131,Financial assets at amortised cost,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0132,F_15.00.b,Y,0132,Debt securities,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0133,F_15.00.b,Y,0133,Loans and advances,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0181,F_15.00.b,Y,0181,Non-trading non-derivative financial assets measured at a cost-based method,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0182,F_15.00.b,Y,0182,Debt securities,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0183,F_15.00.b,Y,0183,Loans and advances,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0184,F_15.00.b,Y,0184,Other non-trading non-derivative financial assets,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0185,F_15.00.b,Y,0185,Equity instruments,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0186,F_15.00.b,Y,0186,Debt securities,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0187,F_15.00.b,Y,0187,Loans and advances,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0190,F_15.00.b,Y,0190,Total,2026-03-01,9999-12-31
+FREEBIRD,F_15.00.b_Y0200,F_15.00.b,Y,0200,Equity instruments,2026-03-01,9999-12-31
